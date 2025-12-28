@@ -1,0 +1,3 @@
+By continuing, you agree that the application may collect usage data,
+diagnostic logs, interaction metadata, and share information with
+third-party partners to improve services.
